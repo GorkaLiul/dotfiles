@@ -1,0 +1,22 @@
+hide_scroll=true
+width=30%
+lines=11
+line_wrap=word
+term=alacritty
+allow_markup=true
+always_parse_args=false
+show_all=true
+print_command=true
+layer=overlay
+sort_order=default
+gtk_dark=true
+prompt="Qué querés liul?"
+image_size=35
+display_generic=false
+location=center
+key_expand=Tab
+insensitive=false
+single_click=true
+
+allow_images=true
+image_size=28

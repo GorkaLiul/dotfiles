@@ -1,0 +1,14 @@
+# config for swayfx
+
+blur enable
+blur_radius 2
+blur_xray enable
+shadows enable
+corner_radius 5
+
+# swaybar
+layer_effects "panel" corner_radius 5
+layer_effects "panel" blur enable
+layer_effects "panel" blur_radius 2
+layer_effects "panel" shadows enable
+

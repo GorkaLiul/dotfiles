@@ -1,0 +1,6 @@
+2025/11/01-22:38:27.977 bacd Reusing MANIFEST /home/liul/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/MANIFEST-000001
+2025/11/01-22:38:27.978 bacd Recovering log #3
+2025/11/01-22:38:28.008 bacd Reusing old log /home/liul/.config/obsidian/IndexedDB/app_obsidian.md_0.indexeddb.leveldb/000003.log 
+2025/11/01-22:55:27.976 bacc Level-0 table #5: started
+2025/11/01-22:55:28.067 bacc Level-0 table #5: 1964821 bytes OK
+2025/11/01-22:55:28.071 bacc Delete type=0 #3

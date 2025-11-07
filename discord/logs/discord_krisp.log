@@ -1,0 +1,28 @@
+[2025-Oct-30 21:36:14.560 +01:00][139464:139464][info ] Logging initialized
+[2025-Oct-30 21:36:14.560 +01:00][139464:139464][info ] Initializing krisp SDK...
+[2025-Oct-30 21:36:14.560 +01:00][139464:139464][info ] DoKrispInitialize
+[2025-Oct-30 21:36:14.847 +01:00][139464:139464][info ] LoadDynamicKrisp
+[2025-Oct-30 21:36:14.847 +01:00][139464:139464][info ] Did not find KRISP_DYLIB_PATH, skipping dynamic loading
+[2025-Oct-30 21:36:14.847 +01:00][139464:139464][info ] Initializing Krisp SDK in PID 139464, addr 0x7fd0b883cf90
+[2025-Oct-30 21:36:14.849 +01:00][139464:139464][info ] Initialized Krisp SDK successfully
+[2025-Oct-30 21:36:14.849 +01:00][139464:139464][info ] Krisp SDK initialized
+[2025-Oct-30 21:37:00.692 +01:00][139464:139509][info ] KrispNCSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:37:00.692 +01:00][139464:139509][info ] Setting Krisp model: full_NC
+[2025-Oct-30 21:37:00.728 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:37:12.640 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:37:52.495 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:37:54.838 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:37:55.948 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:38:03.265 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:38:14.372 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:38:20.097 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:38:20.331 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:38:20.331 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:38:55.436 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:38:55.446 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:38:56.810 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:38:56.811 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:39:08.052 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:39:08.054 +01:00][139464:139509][info ] KrispVADSetup: sampleRate = 48000, duration = 10
+[2025-Oct-30 21:39:08.060 +01:00][139464:139501][info ] KrispVADReset
+[2025-Oct-30 21:40:32.062 +01:00][139464:139501][info ] KrispVADReset

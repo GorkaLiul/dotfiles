@@ -1,0 +1,5 @@
+2025/10/30-21:36:06.366 21e80 Creating DB /home/liul/.config/discord/Local Storage/leveldb since it was missing.
+2025/10/30-21:36:06.378 21e80 Reusing MANIFEST /home/liul/.config/discord/Local Storage/leveldb/MANIFEST-000001
+2025/10/30-21:42:35.417 21e81 Level-0 table #5: started
+2025/10/30-21:42:35.509 21e81 Level-0 table #5: 2658082 bytes OK
+2025/10/30-21:42:35.513 21e81 Delete type=0 #3
