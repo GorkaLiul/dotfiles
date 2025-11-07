@@ -1,2 +1,3 @@
-2025/11/01-22:38:27.981 bacc Creating DB /home/liul/.config/obsidian/Partitions/vault-d2f9ca0be9efb184/Local Storage/leveldb since it was missing.
-2025/11/01-22:38:27.990 bacc Reusing MANIFEST /home/liul/.config/obsidian/Partitions/vault-d2f9ca0be9efb184/Local Storage/leveldb/MANIFEST-000001
+2025/11/07-16:11:05.614 2fe3 Reusing MANIFEST /home/liul/.config/obsidian/Partitions/vault-d2f9ca0be9efb184/Local Storage/leveldb/MANIFEST-000001
+2025/11/07-16:11:05.615 2fe3 Recovering log #3
+2025/11/07-16:11:05.615 2fe3 Reusing old log /home/liul/.config/obsidian/Partitions/vault-d2f9ca0be9efb184/Local Storage/leveldb/000003.log 

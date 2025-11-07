@@ -1,2 +1,3 @@
-2025/11/01-12:30:34.327 cfa Creating DB /home/liul/.config/obsidian/Session Storage since it was missing.
-2025/11/01-12:30:34.334 cfa Reusing MANIFEST /home/liul/.config/obsidian/Session Storage/MANIFEST-000001
+2025/11/07-15:45:41.954 596 Reusing MANIFEST /home/liul/.config/obsidian/Session Storage/MANIFEST-000001
+2025/11/07-15:45:41.954 596 Recovering log #3
+2025/11/07-15:45:41.954 596 Reusing old log /home/liul/.config/obsidian/Session Storage/000003.log 
